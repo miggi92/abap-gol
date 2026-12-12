@@ -10,46 +10,52 @@ importers:
     devDependencies:
       '@abaplint/cli':
         specifier: ^2.115.18
-        version: 2.118.7
+        version: 2.120.145
       '@abaplint/runtime':
         specifier: ^2.12.26
-        version: 2.13.2
+        version: 2.15.2
       '@abaplint/transpiler-cli':
         specifier: ^2.12.26
-        version: 2.13.2
+        version: 2.15.2
 
 packages:
 
-  '@abaplint/cli@2.118.7':
-    resolution: {integrity: sha512-ZSiAQDM2GxGZFXaNUfE8IgAII9ltwuxGb0bK4tBWTq60QDCHsJs/d2qy7aNpwSE4uT1M/E7o0LzFer2C0Evc1g==}
-    engines: {node: '>=18.0.0'}
+  '@abaplint/cli@2.120.145':
+    resolution: {integrity: sha512-GW05875u/mCX9rHc1oEhEgV3LHQN8VWhFLhZ6Snk6uy0hf7NaKlpWjLhDW8oA4WyR1rX+fD+otnm1BD98zOE6g==}
+    engines: {node: '>=22.0.0'}
     hasBin: true
 
-  '@abaplint/runtime@2.13.2':
-    resolution: {integrity: sha512-S+xYfzxRf4wTd46lb1XHdrEApS/KOjUrP8OfYqPPyRKwwsf45uc9wdLPHVF+QOi/XR0O5uI0PGjVvuTDHwSSjA==}
+  '@abaplint/runtime@2.15.2':
+    resolution: {integrity: sha512-HjkStSYWzvSk7UdDtgpKB7gTSFIxvnF6RzJo8i99YEtwiQcPLraahvH5JsjiqbxQG6Oh2inXqbCQgV5baIhwpA==}
 
-  '@abaplint/transpiler-cli@2.13.2':
-    resolution: {integrity: sha512-ljek3erCI9sZXP5Cj9hu/3LWS0F+05wc9pBWChLWYaCH1zJv+6b4WjlOH/Inrd0b205eM6ECB8yPLPi1WNynew==}
+  '@abaplint/transpiler-cli@2.15.2':
+    resolution: {integrity: sha512-nTg8eBzOjKv3dsWf3DFJzkH15m4D6zoocqzvfD/gty5ANIuB0Gk+pTqqbDjCsdO4XzvmVIUoOxH3rz3RPjmazA==}
     hasBin: true
 
-  temporal-polyfill@0.3.2:
-    resolution: {integrity: sha512-TzHthD/heRK947GNiSu3Y5gSPpeUDH34+LESnfsq8bqpFhsB79HFBX8+Z834IVX68P3EUyRPZK5bL/1fh437Eg==}
+  temporal-polyfill@1.0.9:
+    resolution: {integrity: sha512-DPZZyb4Q8fwVUtWCN0Ugj4ZEHC0BfNHJxqRkNKpCSC9A0m7KowVRBz6mq8SjVvafMG+f7y8uioOICCNmj+j84Q==}
 
-  temporal-spec@0.3.1:
-    resolution: {integrity: sha512-B4TUhezh9knfSIMwt7RVggApDRJZo73uZdj8AacL2mZ8RP5KtLianh2MXxL06GN9ESYiIsiuoLQhgVfwe55Yhw==}
+  temporal-spec@1.0.1:
+    resolution: {integrity: sha512-wxVoanmDeavXie1vu2JaQ3WIc3JZnWAOYFBsJyATaVsXsycKYUflGsyBmrRSnoCpZJpwPyr38VpgSUlQ8CbFxg==}
+
+  temporal-utils@1.0.5:
+    resolution: {integrity: sha512-8gRTzLbYDO3e4riWZ+wbKQ70Q8A5j8EI7fpSPgni151f/dDg26mPwfin1d/xk0TssDGuPE3hNfUwWsZf9DZi3A==}
 
 snapshots:
 
-  '@abaplint/cli@2.118.7': {}
+  '@abaplint/cli@2.120.145': {}
 
-  '@abaplint/runtime@2.13.2':
+  '@abaplint/runtime@2.15.2':
     dependencies:
-      temporal-polyfill: 0.3.2
+      temporal-polyfill: 1.0.9
 
-  '@abaplint/transpiler-cli@2.13.2': {}
+  '@abaplint/transpiler-cli@2.15.2': {}
 
-  temporal-polyfill@0.3.2:
+  temporal-polyfill@1.0.9:
     dependencies:
-      temporal-spec: 0.3.1
+      temporal-spec: 1.0.1
+      temporal-utils: 1.0.5
 
-  temporal-spec@0.3.1: {}
+  temporal-spec@1.0.1: {}
+
+  temporal-utils@1.0.5: {}
